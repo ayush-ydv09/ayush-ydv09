@@ -1,10 +1,8 @@
 # Ayush Yadav
 
-**Embedded Systems | Firmware Development | Digital Design**
+**Embedded Systems Engineer** — Firmware Development · Microcontrollers · RTOS
 
-I'm a final-year Electronics and Communication Engineering student interested in embedded systems, firmware development, digital design, and semiconductor technology.
-
-I enjoy working with microcontrollers, writing C/C++ code, interfacing hardware, and learning how digital circuits and processors are designed.
+I build firmware and hardware-driven systems, working across microcontroller programming, peripheral interfacing, and real-time system fundamentals. I’m also exploring digital logic and processor architecture, with a focus on understanding how hardware and software work together. I value clean code, practical problem-solving, and engineering systems that are reliable by design.
 
 ## Technical Skills & Interests
 
