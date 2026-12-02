@@ -22,8 +22,7 @@ Arduino-based 4-DOF arm control using analog joystick inputs and servo motors. T
 ### [food-spoilage-monitoring-system](https://github.com/ayush-ydv09/food-spoilage-monitoring-system)
 An IoT prototype using an ESP32, DHT22, MQ-series gas sensors, and an OLED display for environmental monitoring and local alerts. Current work includes understanding sensor warm-up, drift, humidity effects, and baseline characterization.
 
-### Virtual Sensor Firmware
-A C-based firmware practice project using GCC. Focus areas include sensor-data validation, safe-range checks, status handling, alarm counting, and average calculation.
+
 
 ## What I'm working on now
 
